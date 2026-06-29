@@ -1,0 +1,93 @@
+{
+  "theme": "dark",
+  "archetype": "4 (Swiss & High-Contrast) / Neo-Brutalist",
+  "colors": {
+    "background": "#0D0D0D",
+    "surface": "#1A1A1A",
+    "text_primary": "#F5F5F0",
+    "text_secondary": "#A1A1AA",
+    "accent": "#00BFFF",
+    "border_and_shadow": "#000000",
+    "error": "#FF3B30",
+    "success": "#34C759"
+  },
+  "typography": {
+    "headings": "Chivo",
+    "body": "Outfit",
+    "monospace": "Space Mono",
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl lg:text-7xl font-black uppercase tracking-tighter leading-none",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl font-black uppercase tracking-tight",
+      "h3": "text-xl sm:text-2xl font-bold uppercase",
+      "body": "text-base font-normal tracking-wide",
+      "code": "font-mono text-sm",
+      "tags": "font-mono text-xs uppercase font-bold tracking-wider"
+    }
+  },
+  "spacing_and_layout": {
+    "general": "Raw, intentional, asymmetric grids. Generous spacing (p-8 to p-16 for sections). Oversized section labels.",
+    "containers": "p-6 md:p-8 border-[3px] border-black bg-[#1A1A1A] shadow-[4px_4px_0px_#000000]",
+    "buttons": "px-6 py-3 border-[3px] border-black bg-transparent text-[#F5F5F0] hover:bg-[#00BFFF] hover:text-[#0D0D0D] font-black uppercase transition-none shadow-[4px_4px_0px_#000000] active:shadow-none active:translate-y-[4px] active:translate-x-[4px]",
+    "radius": "rounded-none everywhere except pill-shaped tags which are rounded-full",
+    "mobile_nav": "Full-screen black overlay (#0D0D0D) for mobile menu with oversized links"
+  },
+  "components": {
+    "navbar": {
+      "logo": "font-mono font-bold text-2xl with blue '>' cursor before it (text-[#00BFFF])",
+      "links": "Library | Request | About (font-bold uppercase hover:text-[#00BFFF] hover:underline decoration-2 underline-offset-4)",
+      "cta": "'Go Premium' outlined button (border-[3px] border-[#00BFFF] text-[#00BFFF] shadow-[4px_4px_0px_#00BFFF] hover:bg-[#00BFFF] hover:text-[#0D0D0D])",
+      "behavior": "Sticky header with solid #0D0D0D bg, z-50, and 3px black bottom border"
+    },
+    "hero": {
+      "tagline": "AUTOMATE THE BORING STUFF.",
+      "highlight": "Blue underline under key phrase using border-b-[6px] border-[#00BFFF]",
+      "layout": "Brutalist oversized typography, stat boxes with thick borders and hard shadows"
+    },
+    "script_card": {
+      "structure": "bg-[#1A1A1A], 3px black border, 4px black shadow. Monospace tags (pill-shaped) in accent color.",
+      "hover": "hover:-translate-y-1 hover:shadow-[6px_6px_0px_#00BFFF] transition-transform",
+      "content": "Title (Chivo), Description (Outfit), Code Snippet Preview (Space Mono, bg-[#000])"
+    },
+    "tags": {
+      "style": "rounded-full px-3 py-1 text-xs font-mono font-bold bg-[#0D0D0D] border-2 border-black text-[#00BFFF]"
+    },
+    "inputs": {
+      "style": "bg-[#0D0D0D] border-[3px] border-black text-[#F5F5F0] p-4 rounded-none focus:outline-none focus:border-[#00BFFF] focus:shadow-[4px_4px_0px_#00BFFF] font-mono"
+    }
+  },
+  "pages": {
+    "home": "Hero section ('AUTOMATE THE BORING STUFF.'), Stat boxes grid, Featured scripts asymmetric grid with oversized labels.",
+    "library": "Sidebar filters + Script card grid + Thick-bordered search bar (mono font).",
+    "script_detail": "Code preview box (mono, dark bg #000, 3px blue border), README markdown rendered, Download CTA. Premium state: blurred code overlay + unlock CTA.",
+    "request": "Form inputs (thick borders, 0 radius), community requests with upvote button (accent color on active).",
+    "admin": "Login, Script CRUD with file upload. Flat tables with thick borders."
+  },
+  "media": {
+    "images": {
+      "hero_background": {
+        "url": "https://images.pexels.com/photos/15638268/pexels-photo-15638268.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Abstract neon blue geometric scene for hero banner background (use highly darkened or at 10% opacity as texture)"
+      },
+      "code_texture": {
+        "url": "https://images.unsplash.com/photo-1709626011485-6fe000ea2dbc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMG5lb24lMjBibHVlfGVufDB8fHx8MTc4MjIwNjQxNHww&ixlib=rb-4.1.0&q=85",
+        "description": "Black and blue abstract background for section separators or premium blurred overlays"
+      }
+    },
+    "icons": "lucide-react, override strokeWidth to 2.5 or 3 for brutalist thick lines"
+  },
+  "accessibility_and_interactions": {
+    "focus": "focus:outline-none focus:ring-0 focus:border-[#00BFFF] focus:shadow-[4px_4px_0px_#00BFFF]",
+    "hover_state": "Sharp transitions. Hover states should feel mechanical, instantaneous, and tactile.",
+    "data_testid": "All interactive and key informational elements MUST include a data-testid attribute (e.g., data-testid='download-script-button')."
+  },
+  "instructions_to_main_agent": [
+    "Strictly adhere to the Brutalist design: #0D0D0D bg, #F5F5F0 text, #00BFFF accent. NO soft shadows, NO rounded corners (except tags).",
+    "Use 3px solid #000000 borders on all cards, inputs, and buttons.",
+    "Apply hard offset shadows: shadow-[4px_4px_0px_#000000].",
+    "Ensure cards have #1A1A1A background so the #000000 border and shadow are visible against the #0D0D0D main background.",
+    "Use 'Chivo' for bold sans-serif headings, 'Outfit' for body, and 'Space Mono' for code/tags. Import them in index.css from Google Fonts.",
+    "Add data-testid attributes to all buttons, inputs, and major sections.",
+    "When using Shadcn components, override their default classes (strip rounded-md, add border-[3px] border-black shadow-[4px_4px_0px_#000000]).",
+    "Premium blurred code should use backdrop-blur-md with a lock icon and a bright #00BFFF CTA overlay."
+  ]
+}
